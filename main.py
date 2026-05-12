@@ -1,7 +1,8 @@
-x = input('Are you happy? ')
-x = x.upper()
+x = int(input("What is your number? "))
 
-if x == 'YES' or x =='YEAH' or x =='SURE' or x =='OF COURES' or x =='Y' or x =='YAS' or x =='YAZ' or x =='YEP':
-    print('That’s good')
+if x == 6 or x == 8:
+    print("That is lucky")
+elif x == 4:
+    print("That is unlucky")
 else:
-    print('That’s bad')
+    print("That is ok")
